@@ -1,0 +1,34 @@
+{
+  "format": "javis-pack-index",
+  "format_version": 1,
+  "store": {
+    "name": "DHH Store",
+    "url": "https://github.com/mrhim08/dhh-ai-store"
+  },
+  "packs": [
+    {
+      "id": "dhh.tu-hoc",
+      "name": {
+        "vi": "Tự học: phản biện 5 vòng trước khi ghi bài",
+        "en": "Self-learning: 5-round self-critique before saving a lesson"
+      },
+      "description": {
+        "vi": "Dặn cộng sự tự phản biện 5 vòng (bằng chứng, phản ví dụ, xung đột luật, nguồn độc, hậu quả) trước khi ghi JAVIS_LESSON.",
+        "en": "Makes the assistant critique itself in 5 rounds (evidence, counterexample, rule conflict, poisoned source, cost of being wrong) before writing a JAVIS_LESSON."
+      },
+      "version": "1.0.0",
+      "kind": "skill",
+      "tier": "data",
+      "category": "ai",
+      "author": {
+        "name": "DHH"
+      },
+      "updated": "2026-12-06",
+      "download": {
+        "url": "dist/dhh.tu-hoc-1.0.0.zip",
+        "sha256": "921d4e7d9a1da7fce649d0b5cd4fb5ee387fa365ce2aad6f60bdde2cb3a79ad3",
+        "size": 3735
+      }
+    }
+  ]
+}

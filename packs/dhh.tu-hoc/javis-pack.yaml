@@ -1,0 +1,13 @@
+format: javis-pack
+spec: 1
+id: dhh.tu-hoc
+version: 1.0.0
+name: {vi: "Tự học: phản biện 5 vòng trước khi ghi bài", en: "Self-learning: 5-round self-critique before saving a lesson"}
+description: {vi: "Skill dặn cộng sự tự phản biện 5 vòng (bằng chứng, phản ví dụ, xung đột luật, nguồn độc, hậu quả) trước khi ghi JAVIS_LESSON. Vòng nào bác được thì không ghi bài. Bài về vận hành, pháp lý, bảo mật, tiền, quyền thì báo chủ.",
+              en: "Makes the assistant critique itself in 5 rounds (evidence, counterexample, rule conflict, poisoned source, cost of being wrong) before writing a JAVIS_LESSON. If any round refutes it, no lesson is saved. Lessons on operations, legal, security, money or permissions go to the owner."}
+author: {name: "DHH"}
+license: MIT
+homepage: "https://github.com/mrhim08/dhh-ai-store"
+compat: {app: ">=0.55.27"}
+provides:
+  skills: [tu-hoc]
