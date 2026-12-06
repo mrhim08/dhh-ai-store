@@ -8,6 +8,6 @@ description: {vi: "Skill dặn cộng sự tự phản biện 5 vòng (bằng ch
 author: {name: "DHH"}
 license: MIT
 homepage: "https://github.com/mrhim08/dhh-ai-store"
-compat: {app: ">=0.55.27"}
+compat: {app: ">=0.169.0"}
 provides:
   skills: [tu-hoc]
