@@ -29,6 +29,30 @@
         "sha256": "b50d3a79122d3cda3b66dc03c53f72e2f122c90a5b5cc45f476d0fbe452ab9ee",
         "size": 3736
       }
+    },
+    {
+      "id": "dhh.soat-rui-ro",
+      "name": {
+        "vi": "Soát rủi ro cho việc không phải mã",
+        "en": "Risk review for non-code work"
+      },
+      "description": {
+        "vi": "Dặn vai kiểm 09 soát việc không phải mã theo tình huống khai thác cụ thể: tài sản, đường đi dữ liệu, bằng chứng, mức.",
+        "en": "Makes the 09 reviewer assess non-code work by concrete exploitation scenarios: assets, data flow, evidence, severity."
+      },
+      "version": "1.0.0",
+      "kind": "skill",
+      "tier": "data",
+      "category": "ai",
+      "author": {
+        "name": "DHH"
+      },
+      "updated": "2026-12-11",
+      "download": {
+        "url": "dist/dhh.soat-rui-ro-1.0.0.zip",
+        "sha256": "26eed2d541e50210d87b5cd1e4f1fddaadd5b148b2b8d93b35259af7ea86d68a",
+        "size": 5814
+      }
     }
   ]
 }

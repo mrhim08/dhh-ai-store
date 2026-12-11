@@ -1,0 +1,13 @@
+format: javis-pack
+spec: 1
+id: dhh.soat-rui-ro
+version: 1.0.0
+name: {vi: "Soát rủi ro cho việc không phải mã", en: "Risk review for non-code work"}
+description: {vi: "Skill dặn vai kiểm 09 soát việc không phải mã theo tình huống khai thác cụ thể: tài sản, đường đi dữ liệu, bằng chứng, mức. Kết luận đạt, trả 05 sửa, hoặc chặn và báo Quản Gia trình chủ.",
+              en: "Makes the 09 reviewer assess non-code work by concrete exploitation scenarios: assets, data flow, evidence, severity. Verdict: pass, send back to 05, or block and escalate to the owner."}
+author: {name: "DHH"}
+license: MIT
+homepage: "https://github.com/mrhim08/dhh-ai-store"
+compat: {app: ">=0.169.0"}
+provides:
+  skills: [dhh-soat-rui-ro]

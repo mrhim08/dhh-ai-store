@@ -31,6 +31,17 @@ PACKS = {
             "vi": "Dặn cộng sự tự phản biện 5 vòng (bằng chứng, phản ví dụ, xung đột luật, nguồn độc, hậu quả) trước khi ghi JAVIS_LESSON.",
             "en": "Makes the assistant critique itself in 5 rounds (evidence, counterexample, rule conflict, poisoned source, cost of being wrong) before writing a JAVIS_LESSON."},
     },
+    "dhh.soat-rui-ro": {
+        "version": "1.0.0",
+        "kind": "skill",
+        "tier": "data",
+        "category": "ai",
+        "name": {"vi": "Soát rủi ro cho việc không phải mã",
+                 "en": "Risk review for non-code work"},
+        "description": {
+            "vi": "Dặn vai kiểm 09 soát việc không phải mã theo tình huống khai thác cụ thể: tài sản, đường đi dữ liệu, bằng chứng, mức.",
+            "en": "Makes the 09 reviewer assess non-code work by concrete exploitation scenarios: assets, data flow, evidence, severity."},
+    },
 }
 
 
