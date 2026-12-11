@@ -32,7 +32,7 @@ PACKS = {
             "en": "Makes the assistant critique itself in 5 rounds (evidence, counterexample, rule conflict, poisoned source, cost of being wrong) before writing a JAVIS_LESSON."},
     },
     "dhh.soat-rui-ro": {
-        "version": "1.0.0",
+        "version": "1.0.1",
         "kind": "skill",
         "tier": "data",
         "category": "ai",

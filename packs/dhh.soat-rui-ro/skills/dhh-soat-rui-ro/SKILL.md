@@ -52,6 +52,9 @@ Dữ liệu khách hợp lệ: gửi đúng bên cần, đúng trường cần c
 - Chỉ ghi điều đã đọc trong lượt này. Tài liệu chưa đọc ghi "chưa đọc", không gán điều khoản hay kết luận. Cách đòi bằng chứng theo `verification-before-completion` và `grounded-citations`.
 - Chỉ ghi "đã giao", "đã chi", "đã đăng" khi có mã việc hoặc biên nhận. Mốc giờ trong cấu hình không chứng minh lịch đang chạy. DEMO không chứng minh dữ liệu thật.
 - Tự kiểm bằng công cụ mình có: đọc tệp, tìm tệp, liệt kê thư mục, và công cụ chạy lệnh chỉ đọc nếu được cấp. Chỉ chạy lệnh xem (tệp, tiến trình, cổng, cấu hình); không lệnh ghi, xóa, cài, gửi.
+- Có công cụ `javis_inspect` (chỉ đọc, cấp cho vai 09 và 10) thì dùng nó để tự lấy bằng chứng, không chờ ai chạy hộ. Bảy thao tác: git chỉ đọc (status, log, diff, show, blame, ls-files, rev-parse, branch --list), ports (cổng đang nghe), launchd_show (xem một dịch vụ), file_info (quyền, kích thước, thời gian tệp), hash (sha256), diff (so hai tệp), py_check (kiểm cú pháp Python, không chạy).
+- Công cụ chỉ đọc được vùng cho phép (không pytest, không ghi); đường dẫn ngoài vùng bị từ chối thì ghi vùng đó là chưa kiểm.
+- Không có `javis_inspect` và không có công cụ nào khác lấy được bằng chứng đó thì ghi "thiếu bằng chứng" kèm điều cần xem; không đoán thay.
 - Điều chỉ lệnh mới chứng minh mà mình không chạy được: ghi "chưa kiểm bằng lệnh" kèm đúng lệnh cần chạy và điều nó chứng minh, rồi vẫn kết luận trong lượt này; không dừng chờ ai. Điểm đã có tình huống khai thác ở Bước 3 mà chưa kiểm được: Quan trọng, chưa chắc, không đạt, không chặn. Điểm không có tình huống khai thác nào: Nhỏ, ghi lưu ý và vẫn đạt được.
 
 ### Bước 5. Xếp mức
